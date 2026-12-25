@@ -171,46 +171,46 @@ The following screenshots demonstrate the Employee Management System workflow, f
 ### Step 1: Import the Database
 
 1. Open [http://localhost/phpmyadmin](http://localhost/phpmyadmin) in your browser.
-![Step 1 - Logout](screenshot/img3.png)
+![Step 1 - phpMyAdmin Home](screenshots/img3.png)
 
 2. Select the **Import** tab from the top navigation bar.
-![Step 1 - Logout](screenshot/img4.png)
+![Step 1 - Import Tab](screenshots/img4.png)
 
 3. Click **Choose File** and select the `database/employee_management.sql` file from the project folder.
-![Step 1 - Logout](screenshot/img5.png)
+![Step 1 - Choose File](screenshots/img5.png)
 
 4. Click the **Import** or **Go** button to execute the SQL file.
 
 5. Once imported successfully, the `employee_management` database will appear in phpMyAdmin with its tables.
-![Step 1 - Logout](screenshot/img6.png)
+![Step 1 - Database Imported](screenshots/img6.png)
 
 ### Step 2: Admin Login
-![Step 1 - Admin Login](screenshot/img2.png)
+![Step 2 - Admin Login](screenshots/img2.png)
 
 ### Step 3: Dashboard Overview
-![Step 2 - Dashboard](screenshot/img7.png)
+![Step 3 - Dashboard](screenshots/img7.png)
 
 ### Step 4: Employee List
-![Step 3 - Employee List](screenshot/img9.png)
+![Step 4 - Employee List](screenshots/img9.png)
 
 ### Step 5: Add New Employee
-![Step 4 - Add Employee](screenshot/img8.png)
+![Step 5 - Add Employee](screenshots/img8.png)
 
 ### Step 6: Employee Details
-![Step 5 - Employee Details](screenshot/img9.png)
+![Step 6 - Employee Details](screenshots/img1.png)
 
 ### Step 7: Edit Employee
-![Step 6 - Edit Employee](screenshot/img8.png)
+![Step 7 - Edit Employee](screenshots/img8.png)
 
 ### Step 8: Search Employees
-![Step 7 - Search Employees](screenshot/img9.png)
+![Step 8 - Search Employees](screenshots/img9.png)
 
 ### Step 9: Filter Employees
-![Step 8 - Filter Employees](screenshot/img9.png)
+![Step 9 - Filter Employees](screenshots/img9.png)
 
 ### Step 10: Delete Employee
-![Step 9 - Delete Employee](screenshot/img10.png)
+![Step 10 - Delete Employee](screenshots/img10.png)
 
 ### Step 11: Logout
-![Step 10 - Logout](screenshot/img11.png)
+![Step 11 - Logout](screenshots/img11.png)
 
